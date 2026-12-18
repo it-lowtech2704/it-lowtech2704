@@ -19,9 +19,9 @@
 
 | Project | Organization / Repos | Role | Key Technical Highlights |
 | :--- | :--- | :--- | :--- |
-| **CapNong** *(Produce Rescue Platform)* | [APRP-BE](https://github.com/SEP490-APRP/APRP-BE) · [APRP-FE](https://github.com/SEP490-APRP/APRP-FE) · [APRP-Mobile](https://github.com/SEP490-APRP/APRP-Mobile) | Backend & Fullstack | Multi-tier Hub/Campaign Sub-Admin `HandlerInterceptor` + DB status checks; `PESSIMISTIC_WRITE` cart concurrency locks; Google Cloud Vision search + in-memory Sliding Window Log rate limiter (`10 req/min/IP`); Gemini moderation with Cloudinary rollback; Ubuntu Jammy Docker + GitHub Actions CI/CD |
-| **PET_EYE** *(Pet Health & Boarding)* | [PET_EYE_BE](https://github.com/PetEyeGit/PET_EYE_BE) · [pet-eye-fe](https://github.com/Vu-Sang/pet-eye-fe) · [Flutter App](https://github.com/PRM393-BOOKING-APP/APP) | Backend & Fullstack | Multi-role Transaction & Shop Wallet APIs with parameterized JPQL filtering (shop, status, PayOS/Cash, search); voucher management; timezone-consistent reporting; React revenue dashboard + full-dataset Excel reconciliation export; Flutter STOMP chat |
-| **SBA301** *(Cinema & Movie Platform)* | [SBA301_PROJECT](https://github.com/SBA-BIG-PROJECT/SBA301_PROJECT) · [SBA301_FRONTEND](https://github.com/SBA-BIG-PROJECT/SBA301_FRONTEND) | Backend & Fullstack | Stateless `SecurityFilterChain` (Spring Boot 4 + JWT + BCrypt + role guards); Flyway MySQL migrations; multi-stage Alpine Docker memory tuning (`-Xmx160m`, `UseSerialGC`) for Railway + Vercel CORS |
+| **CapNong** *(Produce Rescue Platform)* | [APRP-BE](https://github.com/SEP490-APRP/APRP-BE) · [APRP-FE](https://github.com/SEP490-APRP/APRP-FE) · [APRP-Mobile](https://github.com/SEP490-APRP/APRP-Mobile) | Backend & Fullstack | Multi-tier Hub/Campaign Sub-Admin `HandlerInterceptor` + DB status checks; `PESSIMISTIC_WRITE` cart concurrency locks; Google Cloud Vision search + Sliding Window rate limiter (`10 req/min/IP`); Gemini moderation; Ubuntu Jammy Docker + Caddy + GitHub Actions CI/CD & Cloudflare DNS/SSL |
+| **PET_EYE** *(Pet Health & Boarding)* | [PET_EYE_BE](https://github.com/PetEyeGit/PET_EYE_BE) · [pet-eye-fe](https://github.com/Vu-Sang/pet-eye-fe) · [Flutter App](https://github.com/PRM393-BOOKING-APP/APP) | Backend & Fullstack | Multi-role Transaction & Shop Wallet APIs with parameterized JPQL filtering (shop, status, PayOS/Cash, search); voucher management; timezone-consistent reporting; React revenue dashboard + Excel reconciliation export (Vercel); Flutter STOMP chat |
+| **SBA301** *(Cinema & Movie Platform)* | [SBA301_PROJECT](https://github.com/SBA-BIG-PROJECT/SBA301_PROJECT) · [SBA301_FRONTEND](https://github.com/SBA-BIG-PROJECT/SBA301_FRONTEND) | Backend & Fullstack | Stateless `SecurityFilterChain` (Spring Boot 4 + JWT + BCrypt + role guards); Flyway MySQL migrations; Alpine Docker tuning (`-Xmx160m`, `UseSerialGC`) deployed on Railway + Vercel SPA with dynamic CORS |
 | **Travel Guide** *(AWS FCJ OJT)* | [travel-guide](https://github.com/iamhieunguyen/travel-guide) · [Worklog Site](https://it-lowtech2704.github.io/FCJ_WORKLOG/) | Cloud Intern (OJT) | Team AWS Serverless architecture (SAM, Lambda, API Gateway, DynamoDB, Cognito, SQS/SNS, React); integrated Amazon Rekognition image tagging/moderation, 4-image upload validation, CORS fixes, and search/profile features |
 | **Additional Team Projects** | [MLN122-CoTyPhu](https://github.com/MLN122-CoTyPhu/web-FE) · [DNAEasy](https://github.com/duongvanquyetd/DNAEasy) | Fullstack Contributor | Real-time multiplayer state sync (`Next.js`, `Socket.io`, `Express`, `Supabase`) & Java + React service/blog management |
 
@@ -51,6 +51,9 @@
 ![AWS](https://img.shields.io/badge/AWS_Serverless-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_DNS%2FSSL-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Google Cloud Vision](https://img.shields.io/badge/Google_Cloud_Vision-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
